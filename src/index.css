@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 selection:bg-slate-900 selection:text-white;
+  }
+}
+
+.bento-card {
+  @apply bg-white border border-slate-200 shadow-sm transition-all duration-300;
+}
+
+.bento-card:hover {
+  @apply border-slate-300 shadow-md;
+}
+
+.text-subtle {
+  @apply text-slate-500 font-mono text-[10px] uppercase tracking-widest;
+}
+
+.diagram-container {
+  @apply border border-dashed border-slate-200 rounded bg-slate-50/50 overflow-hidden;
+}
